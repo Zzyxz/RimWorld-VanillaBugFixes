@@ -99,6 +99,7 @@ public class VanillaBugFixesMod : Mod
         new PortalMultiSelectFix(),
         new MoodThoughtDuplicateFix(),
         new WorldPollutionAmountFix(),
+        new UniqueIngredientResetFix(),
     };
 
     private Vector2 scroll;
