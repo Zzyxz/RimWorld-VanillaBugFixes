@@ -98,6 +98,7 @@ public class VanillaBugFixesMod : Mod
         new InventoryKeepListFix(),
         new PortalMultiSelectFix(),
         new MoodThoughtDuplicateFix(),
+        new WorldPollutionAmountFix(),
     };
 
     private Vector2 scroll;
