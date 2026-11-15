@@ -103,6 +103,7 @@ public class VanillaBugFixesMod : Mod
         new IdeoFoodThoughtResetFix(),
         new SowExtractTreeFix(),
         new IdeoReformCopyFix(),
+        new AutoSlaughterProtectFix(),
     };
 
     private Vector2 scroll;
