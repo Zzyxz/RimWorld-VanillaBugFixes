@@ -100,6 +100,7 @@ public class VanillaBugFixesMod : Mod
         new MoodThoughtDuplicateFix(),
         new WorldPollutionAmountFix(),
         new UniqueIngredientResetFix(),
+        new IdeoFoodThoughtResetFix(),
     };
 
     private Vector2 scroll;
