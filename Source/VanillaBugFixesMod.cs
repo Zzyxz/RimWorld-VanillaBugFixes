@@ -101,6 +101,7 @@ public class VanillaBugFixesMod : Mod
         new WorldPollutionAmountFix(),
         new UniqueIngredientResetFix(),
         new IdeoFoodThoughtResetFix(),
+        new SowExtractTreeFix(),
     };
 
     private Vector2 scroll;
