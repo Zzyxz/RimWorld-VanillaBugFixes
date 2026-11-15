@@ -104,6 +104,7 @@ public class VanillaBugFixesMod : Mod
         new SowExtractTreeFix(),
         new IdeoReformCopyFix(),
         new AutoSlaughterProtectFix(),
+        new GeneAbilityKeepFix(),
     };
 
     private Vector2 scroll;
