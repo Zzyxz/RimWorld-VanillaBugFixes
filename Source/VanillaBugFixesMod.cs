@@ -102,6 +102,7 @@ public class VanillaBugFixesMod : Mod
         new UniqueIngredientResetFix(),
         new IdeoFoodThoughtResetFix(),
         new SowExtractTreeFix(),
+        new IdeoReformCopyFix(),
     };
 
     private Vector2 scroll;
