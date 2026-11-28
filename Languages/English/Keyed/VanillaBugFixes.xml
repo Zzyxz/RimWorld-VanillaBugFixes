@@ -142,4 +142,6 @@
 	<VBF_OverseerRemoveBandwidthTip>When a mech dies or gets disconnected, the game doesn't recheck the bandwidth of the other mechs. A younger mech that was over the limit stays unusable and keeps counting down to going feral. Paused gestator bills stay paused too. With this fix bandwidth is recalculated right away.</VBF_OverseerRemoveBandwidthTip>
 	<VBF_SustainerMapVoices>Looping sounds of the map you watch stay audible</VBF_SustainerMapVoices>
 	<VBF_SustainerMapVoicesTip>With several maps loaded, looping sounds like fire or machines on the map you are looking at can fall silent. Sounds from the other maps take their place in the limited sound slots. With this fix sounds from other maps always come last.</VBF_SustainerMapVoicesTip>
+	<VBF_SustainerGameSpeed>Speeches go quiet at high game speed</VBF_SustainerGameSpeed>
+	<VBF_SustainerGameSpeedTip>Some looping sounds, like throne room and leader speeches or labor sounds, are meant to play only up to double speed. In the base game they keep playing sped up at the higher speeds. With this fix they go quiet at those speeds and come back when you slow down.</VBF_SustainerGameSpeedTip>
 </LanguageData>

@@ -108,6 +108,7 @@ public class VanillaBugFixesMod : Mod
         new MechClusterCellFix(),
         new OverseerRemoveBandwidthFix(),
         new SustainerMapVoicesFix(),
+        new SustainerGameSpeedFix(),
     };
 
     private Vector2 scroll;
