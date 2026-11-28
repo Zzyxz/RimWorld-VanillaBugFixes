@@ -136,4 +136,6 @@
 	<VBF_AutoSlaughterProtectTip>In the auto slaughter window the boxes for pregnant and bonded animals don't update the list of animals picked for slaughter. If you uncheck one, animals that were already picked can still be slaughtered until something arrives on or leaves the map. With this fix the list is rebuilt as soon as you change a box.</VBF_AutoSlaughterProtectTip>
 	<VBF_GeneAbilityKeep>Gene abilities stay with a second copy of the gene</VBF_GeneAbilityKeep>
 	<VBF_GeneAbilityKeepTip>A pawn can have the same gene twice, once as its own gene and once from a xenogerm. Both give the same ability. Removing one of them, for example by implanting a new xenogerm, takes the ability away even though the other gene is still there. An impid loses fire spew this way. With this fix the ability stays as long as a gene still grants it.</VBF_GeneAbilityKeepTip>
+	<VBF_MechClusterCell>Mech clusters land on the spot they checked</VBF_MechClusterCell>
+	<VBF_MechClusterCellTip>When a mech cluster can't find a perfect spot, it rates a few other places and should land on the best one. A mix-up makes it land on a random cell that was never rated instead. That cell can be close to your colony or under a roof. With this fix the cluster lands on the spot the search picked.</VBF_MechClusterCellTip>
 </LanguageData>

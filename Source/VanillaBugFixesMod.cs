@@ -105,6 +105,7 @@ public class VanillaBugFixesMod : Mod
         new IdeoReformCopyFix(),
         new AutoSlaughterProtectFix(),
         new GeneAbilityKeepFix(),
+        new MechClusterCellFix(),
     };
 
     private Vector2 scroll;
