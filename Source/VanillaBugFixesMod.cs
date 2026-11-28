@@ -107,6 +107,7 @@ public class VanillaBugFixesMod : Mod
         new GeneAbilityKeepFix(),
         new MechClusterCellFix(),
         new OverseerRemoveBandwidthFix(),
+        new SustainerMapVoicesFix(),
     };
 
     private Vector2 scroll;
