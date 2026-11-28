@@ -144,4 +144,6 @@
 	<VBF_SustainerMapVoicesTip>With several maps loaded, looping sounds like fire or machines on the map you are looking at can fall silent. Sounds from the other maps take their place in the limited sound slots. With this fix sounds from other maps always come last.</VBF_SustainerMapVoicesTip>
 	<VBF_SustainerGameSpeed>Speeches go quiet at high game speed</VBF_SustainerGameSpeed>
 	<VBF_SustainerGameSpeedTip>Some looping sounds, like throne room and leader speeches or labor sounds, are meant to play only up to double speed. In the base game they keep playing sped up at the higher speeds. With this fix they go quiet at those speeds and come back when you slow down.</VBF_SustainerGameSpeedTip>
+	<VBF_RaidArriveModeKeep>Raids keep their planned way of arriving</VBF_RaidArriveModeKeep>
+	<VBF_RaidArriveModeKeepTip>Some raids come with a fixed way of arriving, like the noctols during unnatural darkness. The game treats that as an error, logs a red message and sends them walking in from the map edge instead. With this fix the planned arrival is kept.</VBF_RaidArriveModeKeepTip>
 </LanguageData>

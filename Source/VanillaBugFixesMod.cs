@@ -109,6 +109,7 @@ public class VanillaBugFixesMod : Mod
         new OverseerRemoveBandwidthFix(),
         new SustainerMapVoicesFix(),
         new SustainerGameSpeedFix(),
+        new RaidArriveModeKeepFix(),
     };
 
     private Vector2 scroll;
