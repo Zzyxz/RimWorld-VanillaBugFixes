@@ -138,4 +138,6 @@
 	<VBF_GeneAbilityKeepTip>A pawn can have the same gene twice, once as its own gene and once from a xenogerm. Both give the same ability. Removing one of them, for example by implanting a new xenogerm, takes the ability away even though the other gene is still there. An impid loses fire spew this way. With this fix the ability stays as long as a gene still grants it.</VBF_GeneAbilityKeepTip>
 	<VBF_MechClusterCell>Mech clusters land on the spot they checked</VBF_MechClusterCell>
 	<VBF_MechClusterCellTip>When a mech cluster can't find a perfect spot, it rates a few other places and should land on the best one. A mix-up makes it land on a random cell that was never rated instead. That cell can be close to your colony or under a roof. With this fix the cluster lands on the spot the search picked.</VBF_MechClusterCellTip>
+	<VBF_OverseerRemoveBandwidth>Bandwidth updates when a mech is lost</VBF_OverseerRemoveBandwidth>
+	<VBF_OverseerRemoveBandwidthTip>When a mech dies or gets disconnected, the game doesn't recheck the bandwidth of the other mechs. A younger mech that was over the limit stays unusable and keeps counting down to going feral. Paused gestator bills stay paused too. With this fix bandwidth is recalculated right away.</VBF_OverseerRemoveBandwidthTip>
 </LanguageData>
