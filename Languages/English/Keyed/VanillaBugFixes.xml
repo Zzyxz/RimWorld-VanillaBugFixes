@@ -148,4 +148,6 @@
 	<VBF_RaidArriveModeKeepTip>Some raids come with a fixed way of arriving, like the noctols during unnatural darkness. The game treats that as an error, logs a red message and sends them walking in from the map edge instead. With this fix the planned arrival is kept.</VBF_RaidArriveModeKeepTip>
 	<VBF_WaterBodySplitLoad>Split off water keeps its fish after loading</VBF_WaterBodySplitLoad>
 	<VBF_WaterBodySplitLoadTip>When a moisture pump dries out a narrow spot and cuts a lake or river in two, the cut off part can end up with no fish after you load the save. With this fix the separated water gets its fish again when the game loads.</VBF_WaterBodySplitLoadTip>
+	<VBF_ReformStyleGraphic>Buildings show their new style after a reform</VBF_ReformStyleGraphic>
+	<VBF_ReformStyleGraphicTip>When a reform changes the style of an ideoligion, its altars and other precept buildings keep showing the old style until you load the save again. With this fix they switch to the new style right away.</VBF_ReformStyleGraphicTip>
 </LanguageData>

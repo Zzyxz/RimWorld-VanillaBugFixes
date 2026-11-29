@@ -111,6 +111,7 @@ public class VanillaBugFixesMod : Mod
         new SustainerGameSpeedFix(),
         new RaidArriveModeKeepFix(),
         new WaterBodySplitLoadFix(),
+        new ReformStyleGraphicFix(),
     };
 
     private Vector2 scroll;
