@@ -158,4 +158,6 @@
 	<VBF_OrbitalScannerRoofTip>An orbital scanner needs open sky. The game warns you when one gets roofed over, but the scanner keeps working anyway. With this fix it pauses while it is under a roof.</VBF_OrbitalScannerRoofTip>
 	<VBF_TitleAbilitiesRemove>Title abilities go away with the title</VBF_TitleAbilitiesRemove>
 	<VBF_TitleAbilitiesRemoveTip>When a pawn gives up a title and is left without one, the abilities of that title stay. The throne speech can still be used with no title at all. With this fix the abilities are removed with the title.</VBF_TitleAbilitiesRemoveTip>
+	<VBF_ShuttleLayerBlacklist>Shuttle permit is blocked in orbit</VBF_ShuttleLayerBlacklist>
+	<VBF_ShuttleLayerBlacklistTip>The shuttle permit is meant to be unavailable in orbit, but the game never checks that. The shuttle can be called there anyway. With this fix the permit is disabled in orbit like it should be.</VBF_ShuttleLayerBlacklistTip>
 </LanguageData>
