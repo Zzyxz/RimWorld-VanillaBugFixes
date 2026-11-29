@@ -156,4 +156,6 @@
 	<VBF_VacuumCacheResetTip>After a gravship flight, vacuum barriers and vents can keep using the air data of the map they came from. Turning their power on or off then doesn't update the rooms on the new map until something else changes. With this fix they use the map they stand on.</VBF_VacuumCacheResetTip>
 	<VBF_OrbitalScannerRoof>Orbital scanners stop under a roof</VBF_OrbitalScannerRoof>
 	<VBF_OrbitalScannerRoofTip>An orbital scanner needs open sky. The game warns you when one gets roofed over, but the scanner keeps working anyway. With this fix it pauses while it is under a roof.</VBF_OrbitalScannerRoofTip>
+	<VBF_TitleAbilitiesRemove>Title abilities go away with the title</VBF_TitleAbilitiesRemove>
+	<VBF_TitleAbilitiesRemoveTip>When a pawn gives up a title and is left without one, the abilities of that title stay. The throne speech can still be used with no title at all. With this fix the abilities are removed with the title.</VBF_TitleAbilitiesRemoveTip>
 </LanguageData>

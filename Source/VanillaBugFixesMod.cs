@@ -115,6 +115,7 @@ public class VanillaBugFixesMod : Mod
         new MetalHellReliefSaveFix(),
         new VacuumCacheResetFix(),
         new OrbitalScannerRoofFix(),
+        new TitleAbilitiesRemoveFix(),
     };
 
     private Vector2 scroll;
