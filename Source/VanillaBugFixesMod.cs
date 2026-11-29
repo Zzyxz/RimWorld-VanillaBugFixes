@@ -112,6 +112,7 @@ public class VanillaBugFixesMod : Mod
         new RaidArriveModeKeepFix(),
         new WaterBodySplitLoadFix(),
         new ReformStyleGraphicFix(),
+        new MetalHellReliefSaveFix(),
     };
 
     private Vector2 scroll;

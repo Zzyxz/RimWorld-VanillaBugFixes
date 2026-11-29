@@ -150,4 +150,6 @@
 	<VBF_WaterBodySplitLoadTip>When a moisture pump dries out a narrow spot and cuts a lake or river in two, the cut off part can end up with no fish after you load the save. With this fix the separated water gets its fish again when the game loads.</VBF_WaterBodySplitLoadTip>
 	<VBF_ReformStyleGraphic>Buildings show their new style after a reform</VBF_ReformStyleGraphic>
 	<VBF_ReformStyleGraphicTip>When a reform changes the style of an ideoligion, its altars and other precept buildings keep showing the old style until you load the save again. With this fix they switch to the new style right away.</VBF_ReformStyleGraphicTip>
+	<VBF_MetalHellReliefSave>Threat break after the void ending survives loading</VBF_MetalHellReliefSave>
+	<VBF_MetalHellReliefSaveTip>After you close the void at the end of Anomaly, big threats take a five day break. The game doesn't save when that break started, so loading a save ends it at once. With this fix the break is saved and lasts its full time.</VBF_MetalHellReliefSaveTip>
 </LanguageData>
