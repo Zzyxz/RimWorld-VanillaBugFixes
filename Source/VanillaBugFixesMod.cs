@@ -113,6 +113,7 @@ public class VanillaBugFixesMod : Mod
         new WaterBodySplitLoadFix(),
         new ReformStyleGraphicFix(),
         new MetalHellReliefSaveFix(),
+        new VacuumCacheResetFix(),
     };
 
     private Vector2 scroll;

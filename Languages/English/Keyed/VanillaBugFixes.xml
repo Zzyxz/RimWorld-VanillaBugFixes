@@ -152,4 +152,6 @@
 	<VBF_ReformStyleGraphicTip>When a reform changes the style of an ideoligion, its altars and other precept buildings keep showing the old style until you load the save again. With this fix they switch to the new style right away.</VBF_ReformStyleGraphicTip>
 	<VBF_MetalHellReliefSave>Threat break after the void ending survives loading</VBF_MetalHellReliefSave>
 	<VBF_MetalHellReliefSaveTip>After you close the void at the end of Anomaly, big threats take a five day break. The game doesn't save when that break started, so loading a save ends it at once. With this fix the break is saved and lasts its full time.</VBF_MetalHellReliefSaveTip>
+	<VBF_VacuumCacheReset>Vacuum barriers and vents work on the new map</VBF_VacuumCacheReset>
+	<VBF_VacuumCacheResetTip>After a gravship flight, vacuum barriers and vents can keep using the air data of the map they came from. Turning their power on or off then doesn't update the rooms on the new map until something else changes. With this fix they use the map they stand on.</VBF_VacuumCacheResetTip>
 </LanguageData>
