@@ -114,6 +114,7 @@ public class VanillaBugFixesMod : Mod
         new ReformStyleGraphicFix(),
         new MetalHellReliefSaveFix(),
         new VacuumCacheResetFix(),
+        new OrbitalScannerRoofFix(),
     };
 
     private Vector2 scroll;
