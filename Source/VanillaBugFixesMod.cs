@@ -110,6 +110,7 @@ public class VanillaBugFixesMod : Mod
         new SustainerMapVoicesFix(),
         new SustainerGameSpeedFix(),
         new RaidArriveModeKeepFix(),
+        new WaterBodySplitLoadFix(),
     };
 
     private Vector2 scroll;
