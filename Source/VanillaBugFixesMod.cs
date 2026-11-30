@@ -120,6 +120,7 @@ public class VanillaBugFixesMod : Mod
         new AdultLifeStageFix(),
         new GrowthLetterNoTraitFix(),
         new AutofeedNextBabyFix(),
+        new RemoveHediffNoTargetFix(),
     };
 
     private Vector2 scroll;

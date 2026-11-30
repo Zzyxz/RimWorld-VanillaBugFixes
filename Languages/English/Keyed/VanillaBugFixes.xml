@@ -166,4 +166,6 @@
 	<VBF_GrowthLetterNoTraitTip>If you pick no new trait in a growth moment, opening that letter again from the archive throws an error. After loading a save the archived letter can show a random trait instead. With this fix the archive shows that no trait was picked.</VBF_GrowthLetterNoTraitTip>
 	<VBF_AutofeedNextBaby>Urgent baby feeding checks every baby</VBF_AutofeedNextBaby>
 	<VBF_AutofeedNextBabyTip>Urgent baby feeding only looks at the first hungry baby. If that baby can't be fed right now, other hungry babies that could be fed are skipped. With this fix the search moves on to the next baby.</VBF_AutofeedNextBabyTip>
+	<VBF_RemoveHediffNoTarget>Surgery waits until there is something to remove</VBF_RemoveHediffNoTarget>
+	<VBF_RemoveHediffNoTargetTip>Some surgeries remove a condition without working on a body part, like curing scaria or removing an IUD. They can still start when the patient no longer has the condition. Medicine and anesthetic get used up and a failed surgery can still do harm. With this fix the surgery waits until there is something to remove.</VBF_RemoveHediffNoTargetTip>
 </LanguageData>
