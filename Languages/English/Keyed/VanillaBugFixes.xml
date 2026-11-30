@@ -164,4 +164,6 @@
 	<VBF_AdultLifeStageTip>Pawns that finished growing early, for example in a growth vat or as ageless sanguophages, can stay teenagers past 18. They keep the smaller body, lower health, weaker melee and slower speed of a teenager until the save is loaded again. With this fix they become adults on their birthday.</VBF_AdultLifeStageTip>
 	<VBF_GrowthLetterNoTrait>Growth moments with no new trait</VBF_GrowthLetterNoTrait>
 	<VBF_GrowthLetterNoTraitTip>If you pick no new trait in a growth moment, opening that letter again from the archive throws an error. After loading a save the archived letter can show a random trait instead. With this fix the archive shows that no trait was picked.</VBF_GrowthLetterNoTraitTip>
+	<VBF_AutofeedNextBaby>Urgent baby feeding checks every baby</VBF_AutofeedNextBaby>
+	<VBF_AutofeedNextBabyTip>Urgent baby feeding only looks at the first hungry baby. If that baby can't be fed right now, other hungry babies that could be fed are skipped. With this fix the search moves on to the next baby.</VBF_AutofeedNextBabyTip>
 </LanguageData>

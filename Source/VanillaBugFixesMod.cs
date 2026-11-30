@@ -119,6 +119,7 @@ public class VanillaBugFixesMod : Mod
         new ShuttleLayerBlacklistFix(),
         new AdultLifeStageFix(),
         new GrowthLetterNoTraitFix(),
+        new AutofeedNextBabyFix(),
     };
 
     private Vector2 scroll;
