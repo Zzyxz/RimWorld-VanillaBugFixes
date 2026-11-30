@@ -118,6 +118,7 @@ public class VanillaBugFixesMod : Mod
         new TitleAbilitiesRemoveFix(),
         new ShuttleLayerBlacklistFix(),
         new AdultLifeStageFix(),
+        new GrowthLetterNoTraitFix(),
     };
 
     private Vector2 scroll;
