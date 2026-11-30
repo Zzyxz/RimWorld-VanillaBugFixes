@@ -117,6 +117,7 @@ public class VanillaBugFixesMod : Mod
         new OrbitalScannerRoofFix(),
         new TitleAbilitiesRemoveFix(),
         new ShuttleLayerBlacklistFix(),
+        new AdultLifeStageFix(),
     };
 
     private Vector2 scroll;

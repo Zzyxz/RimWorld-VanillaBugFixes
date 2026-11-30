@@ -160,4 +160,6 @@
 	<VBF_TitleAbilitiesRemoveTip>When a pawn gives up a title and is left without one, the abilities of that title stay. The throne speech can still be used with no title at all. With this fix the abilities are removed with the title.</VBF_TitleAbilitiesRemoveTip>
 	<VBF_ShuttleLayerBlacklist>Shuttle permit is blocked in orbit</VBF_ShuttleLayerBlacklist>
 	<VBF_ShuttleLayerBlacklistTip>The shuttle permit is meant to be unavailable in orbit, but the game never checks that. The shuttle can be called there anyway. With this fix the permit is disabled in orbit like it should be.</VBF_ShuttleLayerBlacklistTip>
+	<VBF_AdultLifeStage>Teenagers become adults at 18</VBF_AdultLifeStage>
+	<VBF_AdultLifeStageTip>Pawns that finished growing early, for example in a growth vat or as ageless sanguophages, can stay teenagers past 18. They keep the smaller body, lower health, weaker melee and slower speed of a teenager until the save is loaded again. With this fix they become adults on their birthday.</VBF_AdultLifeStageTip>
 </LanguageData>
