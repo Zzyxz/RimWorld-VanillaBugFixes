@@ -122,6 +122,7 @@ public class VanillaBugFixesMod : Mod
         new AutofeedNextBabyFix(),
         new RemoveHediffNoTargetFix(),
         new DeathrestCasketOwnersFix(),
+        new MedBedNoCareFix(),
     };
 
     private Vector2 scroll;

@@ -170,4 +170,6 @@
 	<VBF_RemoveHediffNoTargetTip>Some surgeries remove a condition without working on a body part, like curing scaria or removing an IUD. They can still start when the patient no longer has the condition. Medicine and anesthetic get used up and a failed surgery can still do harm. With this fix the surgery waits until there is something to remove.</VBF_RemoveHediffNoTargetTip>
 	<VBF_DeathrestCasketOwners>Removing a deathrest casket keeps the normal bed</VBF_DeathrestCasketOwners>
 	<VBF_DeathrestCasketOwnersTip>Tearing down a deathrest casket or setting it to prisoners or slaves takes away the owner's normal bed instead. When the type is changed the casket even stays assigned. With this fix only the casket assignment is removed and the normal bed stays.</VBF_DeathrestCasketOwnersTip>
+	<VBF_MedBedNoCare>Medical bed option respects no medical care</VBF_MedBedNoCare>
+	<VBF_MedBedNoCareTip>A pawn set to no medical care still gets the option to rest in a medical bed when you right click it. Clicking it does nothing. With this fix the option is greyed out and says that medical care is disabled.</VBF_MedBedNoCareTip>
 </LanguageData>
