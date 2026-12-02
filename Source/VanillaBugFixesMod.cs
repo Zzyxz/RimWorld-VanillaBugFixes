@@ -121,6 +121,7 @@ public class VanillaBugFixesMod : Mod
         new GrowthLetterNoTraitFix(),
         new AutofeedNextBabyFix(),
         new RemoveHediffNoTargetFix(),
+        new DeathrestCasketOwnersFix(),
     };
 
     private Vector2 scroll;
