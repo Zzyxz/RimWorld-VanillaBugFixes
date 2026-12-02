@@ -124,6 +124,7 @@ public class VanillaBugFixesMod : Mod
         new DeathrestCasketOwnersFix(),
         new MedBedNoCareFix(),
         new ExtinguishMultiSelectFix(),
+        new RescueNearbyBedFix(),
     };
 
     private Vector2 scroll;
