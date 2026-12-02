@@ -178,4 +178,6 @@
 	<VBF_RescueNearbyBedTip>Animals trained to rescue always go for the closest downed pawn. If that one is a mech or an animal that can't get a bed, they give up and a bleeding colonist nearby is left lying. With this fix they skip anyone without a usable bed and rescue the next one.</VBF_RescueNearbyBedTip>
 	<VBF_GraveOtherAssignment>Burial in another grave frees the old one</VBF_GraveOtherAssignment>
 	<VBF_GraveOtherAssignmentTip>When a pawn with an assigned grave is buried somewhere else, the old grave stays assigned to them. It stays empty and blocked for good. With this fix the old assignment is cleared once the body is buried elsewhere.</VBF_GraveOtherAssignmentTip>
+	<VBF_OpenCasketNullSafe>Cryptosleep caskets still open when one is gone</VBF_OpenCasketNullSafe>
+	<VBF_OpenCasketNullSafeTip>Some events open a group of cryptosleep caskets at once. If one of them was destroyed and the save was loaded again, the game throws an error every tick and the other caskets never open. With this fix missing caskets are skipped and the others open as planned.</VBF_OpenCasketNullSafeTip>
 </LanguageData>
