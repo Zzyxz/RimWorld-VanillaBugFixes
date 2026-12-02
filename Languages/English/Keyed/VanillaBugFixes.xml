@@ -172,4 +172,6 @@
 	<VBF_DeathrestCasketOwnersTip>Tearing down a deathrest casket or setting it to prisoners or slaves takes away the owner's normal bed instead. When the type is changed the casket even stays assigned. With this fix only the casket assignment is removed and the normal bed stays.</VBF_DeathrestCasketOwnersTip>
 	<VBF_MedBedNoCare>Medical bed option respects no medical care</VBF_MedBedNoCare>
 	<VBF_MedBedNoCareTip>A pawn set to no medical care still gets the option to rest in a medical bed when you right click it. Clicking it does nothing. With this fix the option is greyed out and says that medical care is disabled.</VBF_MedBedNoCareTip>
+	<VBF_ExtinguishMultiSelect>Extinguish orders go only to pawns that can do it</VBF_ExtinguishMultiSelect>
+	<VBF_ExtinguishMultiSelectTip>When you select several pawns and order them to put out a fire, pawns that couldn't get the order alone still get it. Paramedic mechs and pawns that can't use their hands are sent too. With this fix only pawns that can fight fires get the order.</VBF_ExtinguishMultiSelectTip>
 </LanguageData>

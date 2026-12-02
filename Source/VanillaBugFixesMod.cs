@@ -123,6 +123,7 @@ public class VanillaBugFixesMod : Mod
         new RemoveHediffNoTargetFix(),
         new DeathrestCasketOwnersFix(),
         new MedBedNoCareFix(),
+        new ExtinguishMultiSelectFix(),
     };
 
     private Vector2 scroll;
