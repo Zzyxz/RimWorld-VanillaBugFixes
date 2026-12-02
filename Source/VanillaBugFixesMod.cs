@@ -125,6 +125,7 @@ public class VanillaBugFixesMod : Mod
         new MedBedNoCareFix(),
         new ExtinguishMultiSelectFix(),
         new RescueNearbyBedFix(),
+        new GraveOtherAssignmentFix(),
     };
 
     private Vector2 scroll;
