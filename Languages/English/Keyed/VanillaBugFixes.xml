@@ -184,4 +184,6 @@
 	<VBF_InsertKeyTip>Since the new engine layer the Insert key does nothing. The dev log key doesn't open the log and Insert can't be bound in the key settings. With this fix Insert works like any other key.</VBF_InsertKeyTip>
 	<VBF_StylingDesiredColor>Styling station keeps ordered clothing colors</VBF_StylingDesiredColor>
 	<VBF_StylingDesiredColorTip>If you ordered a new color for a piece of clothing and open the styling station again, its preview wipes that order. Closing the station then leaves the clothing without the ordered color. With this fix the order stays.</VBF_StylingDesiredColorTip>
+	<VBF_StyleRequiredGene>Styles that need a gene are only offered with it</VBF_StyleRequiredGene>
+	<VBF_StyleRequiredGeneTip>Some hair styles and beards need a gene or a ghoul body, like furskin beards. The styling station and new pawns still use them without it, so a baseliner can wear a furskin beard. With this fix such styles are only picked by pawns that have what they need.</VBF_StyleRequiredGeneTip>
 </LanguageData>
