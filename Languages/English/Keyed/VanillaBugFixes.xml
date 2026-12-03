@@ -182,4 +182,6 @@
 	<VBF_OpenCasketNullSafeTip>Some events open a group of cryptosleep caskets at once. If one of them was destroyed and the save was loaded again, the game throws an error every tick and the other caskets never open. With this fix missing caskets are skipped and the others open as planned.</VBF_OpenCasketNullSafeTip>
 	<VBF_InsertKey>Insert key works again</VBF_InsertKey>
 	<VBF_InsertKeyTip>Since the new engine layer the Insert key does nothing. The dev log key doesn't open the log and Insert can't be bound in the key settings. With this fix Insert works like any other key.</VBF_InsertKeyTip>
+	<VBF_StylingDesiredColor>Styling station keeps ordered clothing colors</VBF_StylingDesiredColor>
+	<VBF_StylingDesiredColorTip>If you ordered a new color for a piece of clothing and open the styling station again, its preview wipes that order. Closing the station then leaves the clothing without the ordered color. With this fix the order stays.</VBF_StylingDesiredColorTip>
 </LanguageData>

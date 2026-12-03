@@ -128,6 +128,7 @@ public class VanillaBugFixesMod : Mod
         new GraveOtherAssignmentFix(),
         new OpenCasketNullSafeFix(),
         new InsertKeyFix(),
+        new StylingDesiredColorFix(),
     };
 
     private Vector2 scroll;
