@@ -180,4 +180,6 @@
 	<VBF_GraveOtherAssignmentTip>When a pawn with an assigned grave is buried somewhere else, the old grave stays assigned to them. It stays empty and blocked for good. With this fix the old assignment is cleared once the body is buried elsewhere.</VBF_GraveOtherAssignmentTip>
 	<VBF_OpenCasketNullSafe>Cryptosleep caskets still open when one is gone</VBF_OpenCasketNullSafe>
 	<VBF_OpenCasketNullSafeTip>Some events open a group of cryptosleep caskets at once. If one of them was destroyed and the save was loaded again, the game throws an error every tick and the other caskets never open. With this fix missing caskets are skipped and the others open as planned.</VBF_OpenCasketNullSafeTip>
+	<VBF_InsertKey>Insert key works again</VBF_InsertKey>
+	<VBF_InsertKeyTip>Since the new engine layer the Insert key does nothing. The dev log key doesn't open the log and Insert can't be bound in the key settings. With this fix Insert works like any other key.</VBF_InsertKeyTip>
 </LanguageData>

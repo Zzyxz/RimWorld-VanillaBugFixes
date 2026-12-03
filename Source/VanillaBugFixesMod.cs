@@ -127,6 +127,7 @@ public class VanillaBugFixesMod : Mod
         new RescueNearbyBedFix(),
         new GraveOtherAssignmentFix(),
         new OpenCasketNullSafeFix(),
+        new InsertKeyFix(),
     };
 
     private Vector2 scroll;
