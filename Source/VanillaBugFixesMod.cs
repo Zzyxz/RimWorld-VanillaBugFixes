@@ -131,6 +131,7 @@ public class VanillaBugFixesMod : Mod
         new StylingDesiredColorFix(),
         new StyleRequiredGeneFix(),
         new MineVeinFogNullFix(),
+        new PortraitDirtyOffscreenFix(),
     };
 
     private Vector2 scroll;

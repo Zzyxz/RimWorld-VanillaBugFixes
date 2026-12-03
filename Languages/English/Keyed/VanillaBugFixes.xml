@@ -188,4 +188,6 @@
 	<VBF_StyleRequiredGeneTip>Some hair styles and beards need a gene or a ghoul body, like furskin beards. The styling station and new pawns still use them without it, so a baseliner can wear a furskin beard. With this fix such styles are only picked by pawns that have what they need.</VBF_StyleRequiredGeneTip>
 	<VBF_MineVeinFogNull>Vein mining tool over hidden cells</VBF_MineVeinFogNull>
 	<VBF_MineVeinFogNullTip>Dragging the vein mining tool over a hidden cave or room throws an error when it hits a hidden cell with no rock. The rest of the marking is cut off. With this fix such cells are skipped.</VBF_MineVeinFogNullTip>
+	<VBF_PortraitDirtyOffscreen>Portraits update for pawns off screen</VBF_PortraitDirtyOffscreen>
+	<VBF_PortraitDirtyOffscreenTip>When a pawn that is off screen changes clothes or style, the colonist bar portrait and the styling station preview can keep the old look. With this fix they update right away.</VBF_PortraitDirtyOffscreenTip>
 </LanguageData>
