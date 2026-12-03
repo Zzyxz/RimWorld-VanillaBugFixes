@@ -186,4 +186,6 @@
 	<VBF_StylingDesiredColorTip>If you ordered a new color for a piece of clothing and open the styling station again, its preview wipes that order. Closing the station then leaves the clothing without the ordered color. With this fix the order stays.</VBF_StylingDesiredColorTip>
 	<VBF_StyleRequiredGene>Styles that need a gene are only offered with it</VBF_StyleRequiredGene>
 	<VBF_StyleRequiredGeneTip>Some hair styles and beards need a gene or a ghoul body, like furskin beards. The styling station and new pawns still use them without it, so a baseliner can wear a furskin beard. With this fix such styles are only picked by pawns that have what they need.</VBF_StyleRequiredGeneTip>
+	<VBF_MineVeinFogNull>Vein mining tool over hidden cells</VBF_MineVeinFogNull>
+	<VBF_MineVeinFogNullTip>Dragging the vein mining tool over a hidden cave or room throws an error when it hits a hidden cell with no rock. The rest of the marking is cut off. With this fix such cells are skipped.</VBF_MineVeinFogNullTip>
 </LanguageData>

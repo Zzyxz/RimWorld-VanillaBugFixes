@@ -130,6 +130,7 @@ public class VanillaBugFixesMod : Mod
         new InsertKeyFix(),
         new StylingDesiredColorFix(),
         new StyleRequiredGeneFix(),
+        new MineVeinFogNullFix(),
     };
 
     private Vector2 scroll;
