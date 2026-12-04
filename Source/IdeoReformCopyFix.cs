@@ -22,6 +22,17 @@ public class IdeoReformCopyFix : Fix
         harmony.Patch(AccessTools.DeclaredMethod(typeof(Ideo), nameof(Ideo.CopyTo), new[] { typeof(Ideo) })
                 ?? throw new Exception("Ideo.CopyTo not found"),
             postfix: new HarmonyMethod(typeof(IdeoReformCopyFix), nameof(IdeoPostfix)));
+        harmony.Patch(AccessTools.DeclaredMethod(typeof(Precept_Ritual), nameof(Precept_Ritual.RemoveObligation))
+                ?? throw new Exception("Precept_Ritual.RemoveObligation not found"),
+            prefix: new HarmonyMethod(typeof(IdeoReformCopyFix), nameof(RemoveObligationPrefix)));
+    }
+
+    public static void RemoveObligationPrefix(Precept_Ritual __instance, bool completed)
+    {
+        if (instance.On && completed && __instance.completedObligations == null)
+        {
+            __instance.completedObligations = new List<RitualObligation>();
+        }
     }
 
     public static void RitualPostfix(Precept_Ritual __instance, Precept other)
@@ -51,6 +62,8 @@ public class IdeoReformCopyFix : Fix
         target.layerBlacklist = __instance.layerBlacklist;
         target.allowOtherInstances = __instance.allowOtherInstances;
         target.ignoreExtremeTemperatures = __instance.ignoreExtremeTemperatures;
+        target.showIdeoIconsInDialog = __instance.showIdeoIconsInDialog;
+        target.cancelIconPathOverride = __instance.cancelIconPathOverride;
     }
 
     public static void IdeoPostfix(Ideo __instance, Ideo ideo)
