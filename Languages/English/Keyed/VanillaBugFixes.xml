@@ -194,4 +194,6 @@
 	<VBF_HateChantThresholdTip>Hate chanters attack once they lose enough of their group. Loading a save rolls this limit again from the current group size. The attack can then start sooner than it would have. With this fix the saved limit is kept.</VBF_HateChantThresholdTip>
 	<VBF_MealStackIngredients>Full meal stacks keep their ingredients</VBF_MealStackIngredients>
 	<VBF_MealStackIngredientsTip>Putting a meal next to a full stack of the same meal still mixes its ingredients into that stack, even though nothing is added. Pawns can then refuse the stack or get wrong thoughts, for example about human meat. With this fix ingredients only mix when meals are really added.</VBF_MealStackIngredientsTip>
+	<VBF_MetalhorrorStackInfection>Hidden metalhorror infections aren't copied</VBF_MetalhorrorStackInfection>
+	<VBF_MetalhorrorStackInfectionTip>Meals cooked by an infected cook can carry a hidden metalhorror infection. When only part of a stack is moved onto another stack, the infections are copied instead of moved, so more meals end up infected. With this fix infections move with the meals they belong to.</VBF_MetalhorrorStackInfectionTip>
 </LanguageData>

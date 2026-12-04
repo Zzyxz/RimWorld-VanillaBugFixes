@@ -134,6 +134,7 @@ public class VanillaBugFixesMod : Mod
         new PortraitDirtyOffscreenFix(),
         new HateChantThresholdFix(),
         new MealStackIngredientsFix(),
+        new MetalhorrorStackInfectionFix(),
     };
 
     private Vector2 scroll;
