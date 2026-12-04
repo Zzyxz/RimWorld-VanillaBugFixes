@@ -3,7 +3,7 @@ $project = Join-Path $PSScriptRoot "VanillaBugFixes.csproj"
 $repo = Split-Path $PSScriptRoot -Parent
 $mod = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\..\..\..\VanillaBugFixes"))
 
-foreach ($version in "1.7", "1.6") {
+foreach ($version in "1.7") {
     Write-Host "Building RimWorld $version ..."
     dotnet build $project -c Release "-p:RimWorldVersion=$version" "-p:BaseIntermediateOutputPath=obj/$version/"
     if ($LASTEXITCODE -ne 0) { throw "Build for RimWorld $version failed" }
