@@ -40,8 +40,9 @@ public class ImplantRemovalFix : Fix
         var codes = new List<CodeInstruction>(instructions);
         int at = SingleMatch(codes, i => codes[i].Calls(linq) || (verse != null && codes[i].Calls(verse)), "implant lookup");
         MethodInfo helper = AccessTools.Method(typeof(ImplantRemovalFix), codes[at].Calls(linq) ? nameof(FirstAtPartFunc) : nameof(FirstAtPartPredicate));
+        CodeInstruction original = codes[at];
         codes[at] = new CodeInstruction(OpCodes.Call, helper);
-        codes.Insert(at, new CodeInstruction(OpCodes.Ldarg_2).MoveLabelsFrom(codes[at]));
+        codes.Insert(at, new CodeInstruction(OpCodes.Ldarg_2).MoveLabelsFrom(original).MoveBlocksFrom(original));
         return codes;
     }
 
