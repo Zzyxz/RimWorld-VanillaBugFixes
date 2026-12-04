@@ -38,10 +38,30 @@ public class CaravanPermitCostFix : Fix
                 command.action = () =>
                 {
                     freeField(__instance) = free;
+                    Dialog_MessageBox before = Find.WindowStack.WindowOfType<Dialog_MessageBox>();
                     original();
+                    Dialog_MessageBox box = Find.WindowStack.WindowOfType<Dialog_MessageBox>();
+                    if (box != null && box != before)
+                    {
+                        box.buttonAAction = KeepFree(box.buttonAAction, __instance, free);
+                        box.acceptAction = KeepFree(box.acceptAction, __instance, free);
+                    }
                 };
             }
             yield return gizmo;
         }
+    }
+
+    private static Action KeepFree(Action action, RoyalTitlePermitWorker_Targeted worker, bool free)
+    {
+        if (action == null)
+        {
+            return null;
+        }
+        return () =>
+        {
+            freeField(worker) = free;
+            action();
+        };
     }
 }
