@@ -132,6 +132,7 @@ public class VanillaBugFixesMod : Mod
         new StyleRequiredGeneFix(),
         new MineVeinFogNullFix(),
         new PortraitDirtyOffscreenFix(),
+        new HateChantThresholdFix(),
     };
 
     private Vector2 scroll;
