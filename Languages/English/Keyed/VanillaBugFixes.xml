@@ -192,4 +192,6 @@
 	<VBF_PortraitDirtyOffscreenTip>When a pawn that is off screen changes clothes or style, the colonist bar portrait and the styling station preview can keep the old look. With this fix they update right away.</VBF_PortraitDirtyOffscreenTip>
 	<VBF_HateChantThreshold>Hate chanters keep their attack limit after loading</VBF_HateChantThreshold>
 	<VBF_HateChantThresholdTip>Hate chanters attack once they lose enough of their group. Loading a save rolls this limit again from the current group size. The attack can then start sooner than it would have. With this fix the saved limit is kept.</VBF_HateChantThresholdTip>
+	<VBF_MealStackIngredients>Full meal stacks keep their ingredients</VBF_MealStackIngredients>
+	<VBF_MealStackIngredientsTip>Putting a meal next to a full stack of the same meal still mixes its ingredients into that stack, even though nothing is added. Pawns can then refuse the stack or get wrong thoughts, for example about human meat. With this fix ingredients only mix when meals are really added.</VBF_MealStackIngredientsTip>
 </LanguageData>

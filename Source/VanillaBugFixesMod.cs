@@ -133,6 +133,7 @@ public class VanillaBugFixesMod : Mod
         new MineVeinFogNullFix(),
         new PortraitDirtyOffscreenFix(),
         new HateChantThresholdFix(),
+        new MealStackIngredientsFix(),
     };
 
     private Vector2 scroll;
